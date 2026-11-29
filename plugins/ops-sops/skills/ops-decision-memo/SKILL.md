@@ -10,6 +10,7 @@ license: MIT
 metadata:
   author: universal-sops
   version: "1.0.0"
+  tags: [ops, decision-memo, rfc, architecture-decision, tradeoffs, leadership]
 ---
 
 # Decision Memo & RFC SOP
@@ -45,6 +46,8 @@ Force clear strategic or architectural choices by comparing genuine alternatives
 
 Read [Decision Memo Template & Door Rubric](./references/decision-memo-template.md) when structuring an executive 1-to-6-page memo, build-vs-buy comparison, or architectural RFC.
 
+
+Primary-source citations are listed in `references/sources.md`.
 ## Verification Gate (Definition of Done)
 
 - [ ] Exact decision, owner, and deadline are stated upfront.

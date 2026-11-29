@@ -10,6 +10,7 @@ license: MIT
 metadata:
   author: universal-sops
   version: "1.0.0"
+  tags: [gtm, release-notes, changelog, enablement, migration-guide, communications]
 ---
 
 # Release Communications & Enablement SOP
@@ -43,6 +44,8 @@ Translate shipped engineering work into clear customer value, accurate eligibili
 
 Read [Release Comms Checklist](./references/release-comms-checklist.md) when formatting multi-audience release notes, breaking-change notices, or sales/support battlecards.
 
+
+Primary-source citations are listed in `references/sources.md`.
 ## Verification Gate (Definition of Done)
 
 - [ ] Customer-facing copy leads with concrete user value rather than internal code mechanics.

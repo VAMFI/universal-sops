@@ -9,6 +9,7 @@ license: MIT
 metadata:
   author: universal-sops
   version: "1.1.0"
+  tags: [engineering, code-review, pr-review, security-review, quality, sdlc]
 ---
 
 # Code & Deliverable Review SOP
@@ -50,6 +51,8 @@ Conduct an evidence-based review focused on real defects, edge cases, security, 
 
 Read [Code Review Rubric](./references/code-review-rubric.md) when prioritizing security/correctness audits, assigning `Blocker`/`Important`/`Nit` levels, or packaging context for a fresh-context reviewer.
 
+
+Primary-source citations are listed in `references/sources.md`.
 ## Verification Gate (Definition of Done)
 
 - [ ] Full changed files and affected callers were inspected, not only diff snippets.

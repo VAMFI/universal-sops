@@ -9,6 +9,7 @@ license: MIT
 metadata:
   author: universal-sops
   version: "1.1.0"
+  tags: [engineering, debugging, root-cause, regression-test, triage, sdlc]
 ---
 
 # Root-Cause Debugging SOP
@@ -49,6 +50,8 @@ Reproduce reliably, prove the root cause with evidence, apply the minimal sound 
 
 Read [Root-Cause Debugging Playbook](./references/root-cause-debugging-playbook.md) when isolating flaky/concurrency bugs, running falsifiable hypothesis loops, or checking sibling blast radius.
 
+
+Primary-source citations are listed in `references/sources.md`.
 ## Verification Gate (Definition of Done)
 
 - [ ] Root cause is identified and supported by direct code or runtime evidence.

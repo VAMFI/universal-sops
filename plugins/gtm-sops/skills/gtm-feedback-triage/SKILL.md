@@ -10,6 +10,7 @@ license: MIT
 metadata:
   author: universal-sops
   version: "1.0.0"
+  tags: [gtm, voc, customer-feedback, sales-notes, support-triage, churn]
 ---
 
 # Voice-of-Customer Feedback Triage SOP
@@ -42,6 +43,8 @@ Convert noisy field notes, tickets, and lost-deal logs into segment-weighted pro
 
 Read [VoC Triage Framework](./references/voc-triage-framework.md) when weighting conflicting segments, separating enablement gaps from build requests, or formatting executive VoC digests.
 
+
+Primary-source citations are listed in `references/sources.md`.
 ## Verification Gate (Definition of Done)
 
 - [ ] Every theme separates the customer's stated feature request from the underlying problem.

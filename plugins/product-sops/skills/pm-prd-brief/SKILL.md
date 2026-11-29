@@ -10,6 +10,7 @@ license: MIT
 metadata:
   author: universal-sops
   version: "1.0.0"
+  tags: [product, prd, spec, requirements, non-goals, guardrails, pm]
 ---
 
 # Product Requirements Brief (PRD) SOP
@@ -46,6 +47,8 @@ Specify *what* problem is solved, *for whom*, *what is explicitly out of scope*,
 
 Read [PRD Rubric & One-Pager Template](./references/prd-rubric-and-template.md) when structuring a full PRD, drafting acceptance criteria, or checking completeness across edge cases.
 
+
+Primary-source citations are listed in `references/sources.md`.
 ## Verification Gate (Definition of Done)
 
 - [ ] Problem statement includes real evidence or explicitly marks assumptions as unverified.

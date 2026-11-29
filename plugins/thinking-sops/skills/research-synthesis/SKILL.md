@@ -11,6 +11,7 @@ license: MIT
 metadata:
   author: universal-sops
   version: "1.0.0"
+  tags: [research, synthesis, fact-checking, primary-sources, benchmarks, epistemics]
 ---
 
 # Evidence-Based Research Synthesis SOP
@@ -44,6 +45,8 @@ Distill multi-source inputs into accurate, traceable conclusions without cherry-
 
 Read [Evidence Synthesis Guide](./references/evidence-synthesis-guide.md) when resolving contradictory sources, auditing benchmark validity, or structuring complex comparative matrices.
 
+
+Primary-source citations are listed in `references/sources.md`.
 ## Verification Gate (Definition of Done)
 
 - [ ] Every material claim traces to a named source with relevant scope/conditions preserved.

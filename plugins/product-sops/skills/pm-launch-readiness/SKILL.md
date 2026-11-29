@@ -10,6 +10,7 @@ license: MIT
 metadata:
   author: universal-sops
   version: "1.0.0"
+  tags: [product, launch, go-to-market, rollout, telemetry, rollback, pm]
 ---
 
 # Product Launch Readiness SOP
@@ -45,6 +46,8 @@ Verify operational, analytical, customer-facing, and rollback readiness across f
 
 Read [Cross-Functional Launch Gates](./references/launch-gates.md) when running a full Go/No-Go checklist or sizing gates for low-risk vs. high-risk launches.
 
+
+Primary-source citations are listed in `references/sources.md`.
 ## Verification Gate (Definition of Done)
 
 - [ ] Analytics events and guardrail dashboards are verified before public traffic.

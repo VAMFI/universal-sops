@@ -10,6 +10,7 @@ license: MIT
 metadata:
   author: universal-sops
   version: "1.0.0"
+  tags: [ops, premortem, gary-klein, risk-management, project-planning, tripwires]
 ---
 
 # Project Premortem & Execution Risk SOP
@@ -43,6 +44,8 @@ Assume the initiative has already failed months from now, work backward to surfa
 
 Read [Premortem Playbook & Tripwire Matrix](./references/premortem-playbook.md) when facilitating a team premortem, auditing cross-team dependencies, or designing leading tripwire metrics.
 
+
+Primary-source citations are listed in `references/sources.md`.
 ## Verification Gate (Definition of Done)
 
 - [ ] Critical path and single-threaded milestone owners are explicit.

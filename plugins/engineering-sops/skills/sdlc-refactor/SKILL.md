@@ -9,6 +9,7 @@ license: MIT
 metadata:
   author: universal-sops
   version: "1.1.0"
+  tags: [engineering, refactoring, legacy-code, characterization-tests, clean-code, sdlc]
 ---
 
 # Safe Refactoring SOP
@@ -46,6 +47,8 @@ Improve internal structure and clarity while proving external behavior remains u
 
 Read [Safe Refactoring Checklist](./references/safe-refactoring-checklist.md) when locking untested code with characterization tests, separating structural from behavioral edits, or auditing abstraction payoff.
 
+
+Primary-source citations are listed in `references/sources.md`.
 ## Verification Gate (Definition of Done)
 
 - [ ] Characterization/existing tests ran green before and after the refactor.

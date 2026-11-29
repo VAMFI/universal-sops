@@ -9,6 +9,7 @@ license: MIT
 metadata:
   author: universal-sops
   version: "1.1.0"
+  tags: [engineering, architecture, rfc, design-spec, contracts, migrations, sdlc]
 ---
 
 # Technical Spec & Design SOP
@@ -49,6 +50,8 @@ Produce a concise, implementable design with explicit contracts, failure modes, 
 
 Read [Technical Spec & Risk Checklist](./references/spec-and-risk-checklist.md) when designing public APIs, persistent schema changes, concurrency/idempotency rules, or migration/rollback plans.
 
+
+Primary-source citations are listed in `references/sources.md`.
 ## Verification Gate (Definition of Done)
 
 - [ ] Design references real existing files, symbols, or boundaries rather than unverified assumptions.

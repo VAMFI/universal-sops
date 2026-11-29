@@ -11,6 +11,7 @@ license: MIT
 metadata:
   author: universal-sops
   version: "1.0.0"
+  tags: [writing, editing, bluf, minto-pyramid, mece, clarity, communication]
 ---
 
 # Writing Clarity & BLUF Edit SOP
@@ -45,6 +46,8 @@ Make written drafts immediately scannable, logically airtight, concise, and hone
 
 Read [Minto Pyramid & BLUF Editing Guide](./references/minto-bluf-editing-guide.md) when restructuring long chronological documents, checking MECE grouping, or calibrating executive vs. technical tone.
 
+
+Primary-source citations are listed in `references/sources.md`.
 ## Verification Gate (Definition of Done)
 
 - [ ] Core takeaway, decision, or ask appears in the opening lines (BLUF).

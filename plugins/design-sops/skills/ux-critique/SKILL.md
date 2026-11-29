@@ -11,6 +11,7 @@ license: MIT
 metadata:
   author: universal-sops
   version: "1.0.0"
+  tags: [design, ux-critique, heuristics, nng, wcag22, accessibility, usability]
 ---
 
 # UX Heuristic & Accessibility Critique SOP
@@ -43,6 +44,8 @@ Evaluate interfaces systematically against established usability heuristics and 
 
 Read [Heuristics & WCAG 2.2 Rubric](./references/heuristics-and-wcag-rubric.md) when scoring severity, checking WCAG 2.2 numeric thresholds, or reviewing dense data vs. form surfaces.
 
+
+Primary-source citations are listed in `references/sources.md`.
 ## Verification Gate (Definition of Done)
 
 - [ ] Target user, primary task, and context posture are explicitly stated.

@@ -10,6 +10,7 @@ license: MIT
 metadata:
   author: universal-sops
   version: "1.0.0"
+  tags: [data, anomaly-triage, kpi, observability, etl, telemetry, analytics]
 ---
 
 # KPI Anomaly Triage SOP
@@ -48,6 +49,8 @@ Isolate whether a sudden metric shift is a reporting artifact, broken pipeline, 
 
 Read [Anomaly Diagnostic Tree](./references/anomaly-diagnostic-tree.md) when executing layer-by-layer triage, writing diagnostic queries, or separating telemetry breaks from product regressions.
 
+
+Primary-source citations are listed in `references/sources.md`.
 ## Verification Gate (Definition of Done)
 
 - [ ] Numerator vs. denominator shift and exact onset window are isolated.

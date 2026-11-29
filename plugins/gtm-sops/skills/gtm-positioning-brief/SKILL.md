@@ -10,6 +10,7 @@ license: MIT
 metadata:
   author: universal-sops
   version: "1.0.0"
+  tags: [gtm, positioning, messaging, april-dunford, b2b, icp, marketing]
 ---
 
 # Product Positioning & Messaging SOP
@@ -44,6 +45,8 @@ Establish clear, defensible market positioning in strict dependency order before
 
 Read [April Dunford Positioning Guide](./references/dunford-positioning-guide.md) when translating technical features into buyer value, stress-testing market categories, or auditing messaging copy.
 
+
+Primary-source citations are listed in `references/sources.md`.
 ## Verification Gate (Definition of Done)
 
 - [ ] All 5 positioning steps are derived in order starting from real competitive/status-quo alternatives.

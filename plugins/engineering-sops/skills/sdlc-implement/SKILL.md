@@ -9,6 +9,7 @@ license: MIT
 metadata:
   author: universal-sops
   version: "1.1.0"
+  tags: [engineering, implementation, testing, vertical-slice, tdd, code-quality, sdlc]
 ---
 
 # Feature Implementation SOP
@@ -49,6 +50,8 @@ Deliver scoped, idiomatic, tested code that fits the repository's existing archi
 
 Read [Implementation Guardrails](./references/implementation-guardrails.md) when onboarding to an unfamiliar codebase, structuring vertical slices, or verifying test and diff hygiene.
 
+
+Primary-source citations are listed in `references/sources.md`.
 ## Verification Gate (Definition of Done)
 
 - [ ] Every requirement and acceptance criterion is implemented in production code without TODOs or stubs.

@@ -10,6 +10,7 @@ license: MIT
 metadata:
   author: universal-sops
   version: "1.0.0"
+  tags: [design, ux, user-flows, edge-states, empty-states, error-recovery]
 ---
 
 # UX Flow & State Completeness Audit SOP
@@ -43,6 +44,8 @@ Ensure every user journey handles real-world edge states, failures, interruption
 
 Read [State Completeness Matrix](./references/state-completeness-matrix.md) when auditing complex multi-step journeys (billing, onboarding, permissions, async jobs) to ensure zero missed states.
 
+
+Primary-source citations are listed in `references/sources.md`.
 ## Verification Gate (Definition of Done)
 
 - [ ] End-to-end path from entry to completion and post-completion next step is traced.

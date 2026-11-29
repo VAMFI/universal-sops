@@ -10,6 +10,7 @@ license: MIT
 metadata:
   author: universal-sops
   version: "1.0.0"
+  tags: [design, ux-writing, microcopy, error-messages, cta, clarity]
 ---
 
 # UI Microcopy Audit SOP
@@ -45,6 +46,8 @@ Make every label, empty state, confirmation, and error message immediately scann
 
 Read [Microcopy Standards & Rewrite Patterns](./references/microcopy-standards.md) when rewriting error catalogs, destructive dialogs, empty states, or onboarding tooltips.
 
+
+Primary-source citations are listed in `references/sources.md`.
 ## Verification Gate (Definition of Done)
 
 - [ ] No generic CTAs (`OK`, `Submit`, `Yes/No`) remain on consequential or ambiguous actions.

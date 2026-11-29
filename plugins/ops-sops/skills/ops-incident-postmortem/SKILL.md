@@ -10,6 +10,7 @@ license: MIT
 metadata:
   author: universal-sops
   version: "1.0.0"
+  tags: [ops, postmortem, sre, incident-response, blameless-rca, reliability]
 ---
 
 # Blameless Incident Postmortem SOP
@@ -45,6 +46,8 @@ Analyze operational incidents systematically to eliminate systemic failure paths
 
 Read [Blameless Postmortem Guide](./references/blameless-postmortem-guide.md) when reconstructing complex timelines, categorizing systemic causes, or auditing action-item quality.
 
+
+Primary-source citations are listed in `references/sources.md`.
 ## Verification Gate (Definition of Done)
 
 - [ ] Customer impact and Time-to-Detect / Time-to-Mitigate are quantified (or gaps flagged).

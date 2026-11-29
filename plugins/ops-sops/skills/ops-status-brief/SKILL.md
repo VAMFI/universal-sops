@@ -10,6 +10,7 @@ license: MIT
 metadata:
   author: universal-sops
   version: "1.0.0"
+  tags: [ops, status-update, bluf, executive-communication, rag-status, program-management]
 ---
 
 # Executive Status Brief SOP
@@ -44,6 +45,8 @@ Deliver crisp, honest, BLUF status reports focused on milestone health, actual b
 
 Read [Executive Status Rubric](./references/exec-status-rubric.md) when calibrating Red/Yellow/Green thresholds or formatting multi-workstream executive rollups.
 
+
+Primary-source citations are listed in `references/sources.md`.
 ## Verification Gate (Definition of Done)
 
 - [ ] Overall RAG rating matches stated milestone/metric reality (no "watermelon" green-outside/red-inside reporting).

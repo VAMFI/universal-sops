@@ -10,6 +10,7 @@ license: MIT
 metadata:
   author: universal-sops
   version: "1.0.0"
+  tags: [data, analytics, sql, simpsons-paradox, qa, statistics]
 ---
 
 # Data Analysis & QA Brief SOP
@@ -45,6 +46,8 @@ Verify data grain, join integrity, segment behavior, and statistical validity be
 
 Read [Data QA & Statistical Pitfalls](./references/analysis-qa-and-pitfalls.md) when writing/auditing analytical SQL, diagnosing paradoxical aggregates, or verifying dataset edge cases.
 
+
+Primary-source citations are listed in `references/sources.md`.
 ## Verification Gate (Definition of Done)
 
 - [ ] Population, timeframe, timezone, and exclusion filters are stated explicitly.

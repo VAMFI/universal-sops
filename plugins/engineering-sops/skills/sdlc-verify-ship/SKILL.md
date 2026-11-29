@@ -9,6 +9,7 @@ license: MIT
 metadata:
   author: universal-sops
   version: "1.1.0"
+  tags: [engineering, verification, release, ship-readiness, qa, sdlc]
 ---
 
 # Final Verification & Ship-Readiness SOP
@@ -46,6 +47,8 @@ Prove with fresh, post-edit evidence that the change is complete, clean, safe to
 
 Read [Ship-Readiness Checklist](./references/ship-readiness-checklist.md) when auditing working trees for leaks/stray files, verifying operational/rollback readiness, or writing final verification reports.
 
+
+Primary-source citations are listed in `references/sources.md`.
 ## Verification Gate (Definition of Done)
 
 - [ ] Working tree is clean of stray artifacts, debug code, and unintended changes.

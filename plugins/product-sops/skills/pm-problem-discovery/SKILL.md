@@ -10,6 +10,7 @@ license: MIT
 metadata:
   author: universal-sops
   version: "1.0.0"
+  tags: [product, discovery, marty-cagan, teresa-torres, ost, four-risks, pm]
 ---
 
 # Product Problem Discovery SOP
@@ -45,6 +46,8 @@ Frame the target user outcome, surface hidden assumptions across all four produc
 
 Read [Discovery Frameworks & Risk Rubric](./references/discovery-frameworks.md) when mapping Opportunity Solution Trees, classifying Cagan's 4 risks, or selecting Riskiest Assumption Test patterns.
 
+
+Primary-source citations are listed in `references/sources.md`.
 ## Verification Gate (Definition of Done)
 
 - [ ] Target user segment, problem evidence, and desired outcome are stated separately from any proposed solution.

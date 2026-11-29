@@ -10,6 +10,7 @@ license: MIT
 metadata:
   author: universal-sops
   version: "1.0.0"
+  tags: [product, prioritization, roadmap, tradeoffs, opportunity-cost, rice, pm]
 ---
 
 # Product Prioritization & Tradeoff SOP
@@ -44,6 +45,8 @@ Replace arbitrary scoring tables with explicit criteria, real opportunity cost, 
 
 Read [Tradeoff & Scoring Guardrails](./references/tradeoff-frameworks.md) when choosing between comparison methods (Cost of Delay, RICE-with-evidence, MoSCoW scope cuts) or auditing score manipulation.
 
+
+Primary-source citations are listed in `references/sources.md`.
 ## Verification Gate (Definition of Done)
 
 - [ ] Binding constraint and primary optimization goal are stated upfront.

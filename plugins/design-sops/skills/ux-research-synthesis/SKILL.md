@@ -11,6 +11,7 @@ license: MIT
 metadata:
   author: universal-sops
   version: "1.0.0"
+  tags: [design, ux-research, synthesis, affinity-mapping, cognitive-bias, interviews]
 ---
 
 # UX Research Synthesis SOP
@@ -47,6 +48,8 @@ Turn raw qualitative sessions into trustworthy, bias-checked user insights—nev
 
 Read [Bias & Synthesis Reference](./references/bias-and-synthesis-guide.md) when coding messy transcripts, auditing interview quality, or separating behavior from self-reported wishes.
 
+
+Primary-source citations are listed in `references/sources.md`.
 ## Verification Gate (Definition of Done)
 
 - [ ] Every theme cites exact participant counts (`n/N`) and verbatim evidence from provided notes.

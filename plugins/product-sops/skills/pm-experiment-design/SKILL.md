@@ -11,6 +11,7 @@ license: MIT
 metadata:
   author: universal-sops
   version: "1.0.0"
+  tags: [product, ab-testing, experimentation, statistics, srm, kohavi, oec, pm]
 ---
 
 # Online Experiment Design SOP
@@ -47,6 +48,8 @@ Ensure controlled experiments are statistically powered, structurally valid (no 
 
 Read [A/B Testing Pitfalls & Validity Checklist](./references/ab-testing-pitfalls.md) when computing sample/duration feasibility, diagnosing SRM, or auditing suspicious experiment lifts.
 
+
+Primary-source citations are listed in `references/sources.md`.
 ## Verification Gate (Definition of Done)
 
 - [ ] Falsifiable hypothesis, randomization unit, and spillover check are explicit.

@@ -10,6 +10,7 @@ license: MIT
 metadata:
   author: universal-sops
   version: "1.0.0"
+  tags: [data, metrics, kpi, semantic-layer, dbt, data-contracts, analytics]
 ---
 
 # Metric Specification Contract SOP
@@ -44,6 +45,8 @@ Turn ambiguous KPI names into single-source-of-truth metric contracts so every d
 
 Read [Metric Contract Template](./references/metric-contract-template.md) when drafting a semantic-layer specification, resolving conflicting dashboard definitions, or setting QA checks.
 
+
+Primary-source citations are listed in `references/sources.md`.
 ## Verification Gate (Definition of Done)
 
 - [ ] Formula, numerator, denominator, zero-division, and exclusion rules leave zero room for two analysts to compute different numbers.
