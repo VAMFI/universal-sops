@@ -1,0 +1,17 @@
+{
+  "name": "engineering-sops",
+  "displayName": "Engineering SOPs",
+  "version": "1.1.0",
+  "description": "Universal, stack-agnostic software engineering SOP skills covering spec and design, feature implementation, root-cause debugging, safe refactoring, code review, and ship readiness.",
+  "author": {
+    "name": "VAMFI",
+    "url": "https://github.com/VAMFI"
+  },
+  "homepage": "https://github.com/VAMFI/universal-sops",
+  "repository": "https://github.com/VAMFI/universal-sops",
+  "suggestedPrompts": [
+    "Design a technical spec with edge cases and acceptance criteria before we code",
+    "Debug this failure by reproducing it first and isolating the root cause",
+    "Review my current git diff for correctness, edge cases, security, and test quality"
+  ]
+}

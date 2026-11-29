@@ -1,0 +1,17 @@
+{
+  "name": "ops-sops",
+  "displayName": "Operations & Leadership SOPs",
+  "version": "1.0.0",
+  "description": "Universal operations, program management, and leadership SOP skills covering decision memos, project premortems, blameless incident postmortems, and executive status briefs.",
+  "author": {
+    "name": "VAMFI",
+    "url": "https://github.com/VAMFI"
+  },
+  "homepage": "https://github.com/VAMFI/universal-sops",
+  "repository": "https://github.com/VAMFI/universal-sops",
+  "suggestedPrompts": [
+    "Write a decision memo comparing options, tradeoffs, and reversibility",
+    "Run a pre-launch premortem to surface hidden failure modes and mitigations",
+    "Turn this outage log into a blameless SRE postmortem with preventive actions"
+  ]
+}

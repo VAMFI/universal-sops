@@ -1,0 +1,17 @@
+{
+  "name": "product-sops",
+  "displayName": "Product SOPs",
+  "version": "1.0.0",
+  "description": "Universal product management SOP skills covering problem discovery, PRDs, prioritization tradeoffs, A/B experiment design, and launch readiness.",
+  "author": {
+    "name": "VAMFI",
+    "url": "https://github.com/VAMFI"
+  },
+  "homepage": "https://github.com/VAMFI/universal-sops",
+  "repository": "https://github.com/VAMFI/universal-sops",
+  "suggestedPrompts": [
+    "Run problem discovery and map the riskiest assumptions before we build",
+    "Draft a concise PRD with explicit non-goals and guardrail metrics",
+    "Audit this A/B test plan for power, Sample Ratio Mismatch, and ship criteria"
+  ]
+}

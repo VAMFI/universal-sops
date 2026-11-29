@@ -1,0 +1,17 @@
+{
+  "name": "design-sops",
+  "displayName": "Design & UX SOPs",
+  "version": "1.0.0",
+  "description": "Universal UX and product design SOP skills covering end-to-end flow and state audits, unbiased research synthesis, heuristic/accessibility critiques, and UI microcopy audits.",
+  "author": {
+    "name": "VAMFI",
+    "url": "https://github.com/VAMFI"
+  },
+  "homepage": "https://github.com/VAMFI/universal-sops",
+  "repository": "https://github.com/VAMFI/universal-sops",
+  "suggestedPrompts": [
+    "Audit this user flow for missing empty, loading, error, and permission states",
+    "Synthesize these user interview notes and check for confirmation bias",
+    "Run a heuristic and accessibility UX critique on this interface spec"
+  ]
+}

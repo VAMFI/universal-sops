@@ -1,0 +1,16 @@
+{
+  "name": "thinking-sops",
+  "displayName": "Thinking & Synthesis SOPs",
+  "version": "1.0.0",
+  "description": "Universal cross-functional SOP skills for evidence-grounded research synthesis and structured BLUF/Pyramid clarity editing.",
+  "author": {
+    "name": "VAMFI",
+    "url": "https://github.com/VAMFI"
+  },
+  "homepage": "https://github.com/VAMFI/universal-sops",
+  "repository": "https://github.com/VAMFI/universal-sops",
+  "suggestedPrompts": [
+    "Synthesize these sources, separate verified facts from inference, and check counter-evidence",
+    "Edit this draft using BLUF and the Minto Pyramid Principle to cut fluff and flag weak claims"
+  ]
+}

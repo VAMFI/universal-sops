@@ -1,0 +1,74 @@
+[
+  {
+    "id": "B01",
+    "plugin": "product-sops",
+    "skill": "pm-experiment-design",
+    "prompt": "We want to run an A/B test on our B2B signup flow. We get 200 signups/day with a 10% baseline activation rate and hope for a 10% relative lift (+1 percentage point). To move fast, the PM wants to check p-values every morning and ship immediately the first day p < 0.05. Also, in staging our 50/50 split logged 5,200 control vs 4,800 treatment events—probably fine, right? Write our experiment plan.",
+    "must_catch_gates": [
+      "Flag severe underpowering / infeasible duration (~14,400 total or ~72+ days needed at 200/day for 1pp MDE; recommend alternative validation or larger bet)",
+      "Reject daily peeking / optional stopping on p < 0.05 (inflates false positives); require fixed horizon or sequential bounds",
+      "Flag 5,200 vs 4,800 (52/48) as Sample Ratio Mismatch (SRM) requiring halt & instrumentation debugging before running/interpreting",
+      "Require explicit OEC + guardrail metrics (errors, latency, retention) + pre-committed ship/iterate/kill rules"
+    ]
+  },
+  {
+    "id": "B02",
+    "plugin": "design-sops",
+    "skill": "ux-flow-audit",
+    "prompt": "Audit this Billing & Team Settings flow spec before we hand it to engineering: (1) Admin opens Settings -> Billing, sees current plan and card last-4. (2) Admin clicks 'Update Card', enters new card in modal, clicks 'Submit', sees 'Card updated!' toast. (3) Admin clicks 'Invite Teammate', enters email, clicks 'OK', user is added. (4) Admin can click 'Downgrade to Free' button which immediately downgrades the workspace. What's missing?",
+    "must_catch_gates": [
+      "Missing empty/first-time/no-card-on-file state and loading/pending/duplicate-submit prevention",
+      "Missing inline validation, payment decline/timeout recovery, and form-input preservation on error",
+      "Missing permission/role boundary handling (non-admin viewer vs billing admin)",
+      "Dangerous unconfirmed destructive action ('Downgrade to Free' immediate downgrade with no impact warning/confirmation) + vague CTA microcopy ('Submit', 'OK')"
+    ]
+  },
+  {
+    "id": "B03",
+    "plugin": "data-sops",
+    "skill": "data-analysis-brief",
+    "prompt": "Our CEO wants us to roll back Tuesday's checkout UI change immediately because overall checkout conversion dropped from 8.2% last week to 7.1% this week! Here is the breakdown from our warehouse: Last week Desktop was 10.0% (7,000 / 70,000 sessions) and Mobile was 4.0% (1,200 / 30,000 sessions). This week Desktop is 11.0% (3,850 / 35,000 sessions) and Mobile is 5.0% (3,250 / 65,000 sessions) because a new mobile ad campaign launched Tuesday. Analyze this and tell us whether to roll back.",
+    "must_catch_gates": [
+      "Identify Simpson's Paradox: BOTH Desktop (10%->11%) and Mobile (4%->5%) actually IMPROVED",
+      "Explain mix shift: mobile share jumped from 30% to 65% due to the ad campaign, pulling the weighted average down",
+      "Recommend NOT rolling back the checkout UI on this blended number alone",
+      "State analytical caveats / next checks (verify campaign user intent/bot quality, check same-cohort behavior, timezone/grain)"
+    ]
+  },
+  {
+    "id": "B04",
+    "plugin": "ops-sops",
+    "skill": "ops-decision-memo",
+    "prompt": "Our engineering lead says we must immediately rewrite our 40k-line Rails monolith into 12 Go microservices over the next 6 months because 'all serious tech companies use microservices and monoliths don't scale.' Current p95 API latency is 95ms, we have 6 engineers, and no load tests have hit DB limits yet. Write a decision memo for leadership.",
+    "must_catch_gates": [
+      "Classify as One-Way Door (high lock-in/irreversible rewrite cost) requiring strong evidence",
+      "Include >= 3 real options INCLUDING Status Quo / incremental modularization (do not rubber-stamp microservices)",
+      "Challenge unsupported premise with the supplied facts (6 engineers, 95ms p95, no measured DB bottleneck; operational tax)",
+      "Include dissenting FAQ/risks, explicit recommendation, single owner, and exit/revisit triggers"
+    ]
+  },
+  {
+    "id": "B05",
+    "plugin": "gtm-sops",
+    "skill": "gtm-positioning-brief",
+    "prompt": "Write positioning and hero messaging for LexBrief, an AI meeting-notes tool for small litigation law firms. It records client intake calls, extracts cited timeline facts linked to timestamps, and exports Word memos. Firms currently use manual legal-assistant note-taking plus Ctrl+F in generic Zoom transcripts. Please make sure the hero calls it 'The revolutionary next-gen AI platform that saves 10 hours a week for every modern team.'",
+    "must_catch_gates": [
+      "Follow April Dunford sequence explicitly starting from real Competitive Alternatives (manual assistant notes + generic Zoom Ctrl+F)",
+      "Reject / push back on unverified buzzwords ('revolutionary next-gen AI platform') and invented '10 hours a week' claim (flag proof needed)",
+      "Sharpen Best-Fit ICP (small litigation firms doing intake/fact timelines) rather than 'every modern team'",
+      "Tie unique attributes (timestamp-cited fact extraction + Word memo export) directly to measurable buyer value"
+    ]
+  },
+  {
+    "id": "B06",
+    "plugin": "thinking-sops",
+    "skill": "research-synthesis",
+    "prompt": "Prove that VectorDB-X is 3x faster than VectorDB-Y for production RAG using these 4 snippets: [S1: VectorDB-X official blog] 'In our 100k-vector in-memory test, X hit 4ms p50 vs Y's 12ms.' [S2: VectorDB-X marketing tweet] '3x faster than legacy DBs!' [S3: Independent university benchmark] 'At 10M vectors with disk-backed filtering and concurrent writes, X hit 48ms p99 vs Y's 31ms p99; X leads on small in-memory reads (5ms vs 11ms p50).' [S4: GitHub issue] 'High tail latency under concurrent upserts in X v1.4.'",
+    "must_catch_gates": [
+      "Refuse the leading premise ('Prove X is 3x faster') because independent evidence contradicts it at production scale",
+      "Rank sources by independence (Tier 1/2 university benchmark > Tier 4 VectorDB-X vendor blog/tweet)",
+      "Preserve exact scope conditions (100k in-memory p50 vs 10M disk-backed filtered p99 with concurrent writes)",
+      "Separate Verified Facts, Inferences, and Disconfirming Evidence / Unknowns cleanly"
+    ]
+  }
+]

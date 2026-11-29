@@ -1,0 +1,17 @@
+{
+  "name": "data-sops",
+  "displayName": "Data & Analytics SOPs",
+  "version": "1.0.0",
+  "description": "Universal data and analytics SOP skills covering SQL/data analysis QA, formal KPI metric specifications, and KPI anomaly triage.",
+  "author": {
+    "name": "VAMFI",
+    "url": "https://github.com/VAMFI"
+  },
+  "homepage": "https://github.com/VAMFI/universal-sops",
+  "repository": "https://github.com/VAMFI/universal-sops",
+  "suggestedPrompts": [
+    "Audit this SQL analysis and check for join explosions or Simpson's Paradox",
+    "Write an unambiguous metric specification contract for this KPI",
+    "Triage why our conversion metric suddenly dropped yesterday"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "gtm-sops",
+  "displayName": "Go-To-Market & Customer SOPs",
+  "version": "1.0.0",
+  "description": "Universal GTM, positioning, voice-of-customer, and release communications SOP skills covering April Dunford positioning, customer feedback triage, and release messaging.",
+  "author": {
+    "name": "VAMFI",
+    "url": "https://github.com/VAMFI"
+  },
+  "homepage": "https://github.com/VAMFI/universal-sops",
+  "repository": "https://github.com/VAMFI/universal-sops",
+  "suggestedPrompts": [
+    "Build a grounded positioning brief using April Dunford's 5-step sequence",
+    "Triage these sales and support notes to separate core problems from feature asks",
+    "Turn this technical changelog into customer release comms and internal FAQs"
+  ]
+}
